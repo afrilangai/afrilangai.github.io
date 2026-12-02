@@ -355,7 +355,7 @@ Accepted submissions will be published online in the **[Proceedings of Machine L
 ### Information for accepted authors
 
 * **Camera-ready deadline:** December 3rd, 2026, submitted via OpenReview. Please incorporate the reviewers' suggestions. The author list and title cannot be changed without approval from the program committee.
-* **Format:** Camera-ready versions must strictly follow the [LaTeX style guide and template](https://www.overleaf.com/latex/templates/jmlr-template/zqvxjzpbgxvb). Add this to the footer: *Proceedings of "2026 AI for African Languages Conference. PMLR 2026."*
+* **Format:** Camera-ready versions must strictly follow the [LaTeX style guide and template](https://www.overleaf.com/latex/templates/jmlr-template/zqvxjzpbgxvb). Add this to the footer: *Proceedings of Machine Learning Research 362, 2026. AI for African Languages Conference (AfriLang AI 2026).* In the PMLR LaTeX template, this can be set with `\jmlrvolume{362}`, `\jmlryear{2026}` and `\jmlrworkshop{AI for African Languages Conference (AfriLang AI 2026)}`.
 * **Length:** We encourage papers of around 10 pages, plus up to 2 pages of references. There is no strict maximum page limit for this edition of the conference, so longer papers are acceptable.
 * **Registration:** Each accepted paper must be presented at the conference, and at least one author must register by **November 30th, 2026**, giving the paper ID on the registration form.
 * **Presentation:** Each paper is allocated 10 minutes in total, including the presentation and questions.
