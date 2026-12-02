@@ -350,7 +350,7 @@ Papers will be peer reviewed by at least 3 Programme Committee members and selec
 
 ## Publication
 
-Accepted submissions will be published online in **[PMLR](https://proceedings.mlr.press/)** and shared on the conference website (unless requested otherwise by the authors). Authors of accepted papers will be invited to present their work as lightning talks during dedicated paper panels, followed by interactive Q&A and discussion sessions. Accepted papers will be asked to be revised to at least 5 pages for publication.
+Accepted submissions will be published online in the **[Proceedings of Machine Learning Research (PMLR)](https://proceedings.mlr.press/), Volume 362** and shared on the conference website (unless requested otherwise by the authors). Authors of accepted papers will be invited to present their work as lightning talks during dedicated paper panels, followed by interactive Q&A and discussion sessions. Accepted papers will be asked to be revised to at least 5 pages for publication.
 
 ### Information for accepted authors
 
