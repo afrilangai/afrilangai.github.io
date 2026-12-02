@@ -322,7 +322,7 @@ Submissions must strictly adhere to the **[LaTeX style guide and template](https
 
 ## Format
 
-The conference will take place **fully online** on **December 10th, 2026**. There is no physical venue. To attend, use the **Register** button at the top of this page, which takes you straight to the conference Zoom meeting.
+The conference will take place **fully online** on **December 10th, 2026**. There is no physical venue. To attend, join the conference Zoom meeting here: [Join the AfriLang AI 2026 Zoom meeting](https://mak-ac-ug.zoom.us/j/81793934882?pwd=IVsoifVHyKm1iZVXUAsjvdrkJvpgzx.1).
 
 ## Conference scope and topics
 
