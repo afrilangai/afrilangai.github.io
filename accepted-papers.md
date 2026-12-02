@@ -6,6 +6,8 @@ permalink: /accepted-papers/
 last_modified_date: November 23, 2026
 ---
 
+<style>.main-content p{font-size:.75rem}@media (min-width:31.25rem){.main-content p{font-size:.875rem}}</style>
+
 # Accepted Papers
 
 22 papers have been accepted to the AfriLang AI 2026 Conference. Congratulations to all authors!
