@@ -322,7 +322,7 @@ Submissions must strictly adhere to the **[LaTeX style guide and template](https
 
 ## Format
 
-The conference will take place **fully online**. There is no physical venue. Registered participants will receive joining details by email.
+The conference will take place **fully online** on **December 10th, 2026**. There is no physical venue. To attend, use the **Register** button at the top of this page, which takes you straight to the conference Zoom meeting.
 
 ## Conference scope and topics
 
