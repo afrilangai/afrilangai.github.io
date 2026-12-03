@@ -12,7 +12,7 @@ last_modified_date: November 23, 2026
 
 22 papers have been accepted to the AfriLang AI 2026 Conference. Congratulations to all authors!
 
-*Paper numbers are the OpenReview submission IDs. Author affiliations are shown as provided on OpenReview or during registration. Papers marked non-archival will be presented at the conference but not published in the proceedings.*
+*Paper numbers are the OpenReview submission IDs. Author affiliations are shown as provided on OpenReview or during registration.*
 
 **#1 – Evaluation as Shared Infrastructure: A Cross-Study Review of Reliability Failures in Hausa and Fongbe NLP**  
 Mahounan Pericles Adjovi (Blekinge Institute of Technology); Roald Eiselen (North-West University); Prasenjit Mitra (Victoria University of Wellington)
@@ -50,7 +50,7 @@ Avinash Goutham Aluguvelly (University of Texas at Austin)
 **#39 – Evaluating the Effect of Linguistic Relatedness on Cross-Lingual Transfer in Multilingual ASR for Low-Resource African Languages**  
 Andrei Florian (Princeton University); Cynthia Jayne Amol (Maseno University); Hope Kerubo Ombaba (Maseno University); Xiaoyu Cui (Princeton University); Boniface Mwau (Maseno University); Biatus Maina Kamau (Maseno University); Lilian Diana Awuor Wanzare (Maseno University); Christiane Fellbaum (Princeton University); Happy Buzaaba (Princeton University)
 
-**#42 – LinguoNER: A Language-Agnostic Framework for Named Entity Recognition in Low-Resource Languages with a Focus on Yambeta** *(non-archival)*  
+**#42 – LinguoNER: A Language-Agnostic Framework for Named Entity Recognition in Low-Resource Languages with a Focus on Yambeta**  
 NDE HURICH DILAN (Carnegie Mellon University); Florian Freund (FernUniversität in Hagen); Philippe Tamla (FernUniversität in Hagen); Stephane Donna (ICT University); Tobias Bigala (ICT University); Maxime Yves Julien Manifi Abouh
 
 **#47 – Sunflower at the Edge: Offline Speech Translation for African Languages on Low-Cost Single-Board Computers**  
