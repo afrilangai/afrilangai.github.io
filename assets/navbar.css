@@ -1,6 +1,7 @@
 /* Navbar Styles to match AbiHack 2025 header */
 
 .site-nav {
+  box-sizing: border-box;
   position: fixed;
   top: 0;
   left: 0;
@@ -121,21 +122,77 @@
   background: #1967d2;
 }
 
-@media (max-width: 900px) {
+/* ---------- responsive behaviour ---------- */
+
+/* never break a menu item over two lines ("Accepted / Papers") */
+.site-nav-link { white-space: nowrap; }
+.site-logo-title, .site-nav-actions .btn { white-space: nowrap; }
+
+/* hamburger: hidden on wide screens */
+.nav-toggle { display: none; }
+.nav-toggle-btn { display: none; }
+
+/* medium screens: tighten spacing before anything wraps */
+@media (max-width: 1350px) {
+  .site-nav { padding: 0 1.5rem; }
+  .site-logo { margin-right: 1.5rem; }
+  .site-nav-list { gap: 1.2rem; }
+  .site-nav-link { font-size: 1rem; padding: 0.2rem 0.3rem; }
+  .site-nav-actions { margin-left: 1rem; }
+}
+@media (max-width: 1150px) {
+  .site-logo-subtitle { display: none; }
+  .site-nav-list { gap: 0.8rem; }
+}
+
+/* small screens (phones, narrow windows): collapse into a menu button */
+@media (max-width: 960px) {
   .site-nav {
-    flex-direction: column;
-    align-items: stretch;
+    flex-wrap: wrap;
     height: auto;
+    min-height: 3.5rem;
     padding: 0.5rem 1rem;
+    max-height: 100vh;
+    overflow-y: auto;
   }
-  .site-nav-center {
-    justify-content: flex-start;
-    margin-top: 0.5rem;
+  .site-logo { margin-right: auto; }
+  .site-logo img { height: 1.9rem; }
+  .site-logo-title { font-size: 1.25rem; }
+
+  .nav-toggle-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.45rem;
+    cursor: pointer;
+    border-radius: 0.4rem;
   }
-  .site-nav-actions {
-    margin-left: 0;
-    margin-top: 0.5rem;
+  .nav-toggle-btn span {
+    display: block;
+    height: 3px;
+    border-radius: 2px;
+    background: #3F2B56;
+    transition: transform 0.2s, opacity 0.2s;
   }
+  .nav-toggle:checked + .nav-toggle-btn span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  .nav-toggle:checked + .nav-toggle-btn span:nth-child(2) { opacity: 0; }
+  .nav-toggle:checked + .nav-toggle-btn span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+  .site-nav-center, .site-nav-actions { display: none; width: 100%; }
+  .nav-toggle:checked ~ .site-nav-center,
+  .nav-toggle:checked ~ .site-nav-actions { display: flex; }
+
+  .site-nav-center { justify-content: flex-start; margin-top: 0.5rem; border-top: 1px solid #eee; }
+  .site-nav-list { flex-direction: column; gap: 0; width: 100%; }
+  .site-nav-list li { border-bottom: 1px solid #f2f2f2; }
+  .site-nav-link { display: block; font-size: 1.05rem; padding: 0.75rem 0.25rem; }
+  .site-nav-actions { margin: 0.75rem 0 0.25rem; }
+  .site-nav-actions .btn { width: 100%; text-align: center; margin-bottom: 0 !important; }
+
+  .navbar-spacer { height: 3.5rem !important; }
 }
 
 .navbar-spacer {

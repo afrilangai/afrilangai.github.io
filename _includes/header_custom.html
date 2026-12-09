@@ -11,6 +11,9 @@
     <span class="site-logo-subtitle">Bridging Low-Resource Gaps in African Languages</span>
   </div>
 
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+  <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu"><span></span><span></span><span></span></label>
+
   <div class="site-nav-center">
     <ul class="site-nav-list">
       <li><a href="{{ '/#timelines' | relative_url }}" class="site-nav-link">Dates</a></li>
@@ -32,6 +35,12 @@
   </div>
 </nav>
 <div class="navbar-spacer"></div>
+<script>
+  // close the mobile menu after a link is tapped
+  document.querySelectorAll('.site-nav a').forEach(function (a) {
+    a.addEventListener('click', function () { var t = document.getElementById('nav-toggle'); if (t) t.checked = false; });
+  });
+</script>
 
 <style>
   /* Color theme integration */
