@@ -35,7 +35,7 @@ last_modified_date: December 9, 2026
 | 12:10 – 12:20 | **Paper #47:** Sunflower at the Edge: Offline Speech Translation for African Languages on Low-Cost Single-Board Computers | Tibabwetiza Joel Muhanguzi, Ernest Tonny Mwebaze, John Quinn<br>*Sunbird AI* |
 | 12:20 – 12:40 | **Session 2 panel: Q&A with presenters** | Questions from the audience to this session's presenters |
 | 12:40 – 13:40 | **Lunch Break** |  |
-| 13:40 – 14:10 | **Invited talk: Building African Small Models** (title to be confirmed), followed by Q&A | Crane AI Labs |
+| 13:40 – 14:10 | **Invited talk: Building African Small Models**, followed by Q&A | Crane AI Labs |
 | **14:10 – 16:00** | **Paper Session 3** | **Moderator: Dr. Peter Nabende** |
 | 14:10 – 14:20 | **Paper #1:** Evaluation as Shared Infrastructure: A Cross-Study Review of Reliability Failures in Hausa and Fongbe NLP | Mahounan Pericles Adjovi, Roald Eiselen, Prasenjit Mitra<br>*Blekinge Institute of Technology; North-West University; Victoria University of Wellington* |
 | 14:20 – 14:30 | **Paper #21:** yaaba-4B: Teaching a Small LLM Mooré with Fifteen Million Tokens | Salif Sawadogo, Mahamadi NIKIEMA, David Christophe Pêgdwendé, Josias Kaboré<br>*BurkimbIA; Independent* |
