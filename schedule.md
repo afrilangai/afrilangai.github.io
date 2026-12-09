@@ -14,7 +14,7 @@ last_modified_date: December 9, 2026
 | :--- | :--- | :--- |
 | 09:00 – 09:05 | **Welcome and housekeeping** | MC |
 | 09:05 – 09:15 | **Opening remarks** | Dr. Ernest Mwebaze (Sunbird AI — General Chair) |
-| 09:15 – 09:35 | **Keynote: Frontier AI for African Language Models** | Speaker: John Quinn |
+| 09:15 – 09:35 | **Keynote: Frontier AI for African Language Models** | Speaker: Dr. John Quinn (Sunbird AI) |
 | 09:35 – 09:40 | **Keynote Q&A** | Moderated by MC |
 | **09:40 – 10:50** | **Paper Session 1** | **Moderator: Dr. Joyce Nabende** |
 | 09:40 – 09:50 | **Paper #8:** Beyond Volume: Co-Creation, Representativeness, and Mixed-Method Evaluation for an Under-Resourced Gĩkũyũ Agricultural Corpus | Mark Irura, Markku Tukiainen, Lilian Diana Awuor Wanzare<br>*University of Eastern Finland; Maseno University* |
