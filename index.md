@@ -27,6 +27,17 @@ last_modified_date: October 3rd, 2026
   }
 
   /* Hero Banner */
+  .thanks-note {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid #E65100;
+    background: #FFF4EC;
+    border-radius: 0.5rem;
+    color: #3F2B56;
+    line-height: 1.55;
+  }
+  .thanks-note strong { display: block; font-size: 1.1rem; margin-bottom: 0.25rem; }
+  .thanks-note a { color: #E65100; font-weight: 600; }
   .hero-banner {
     background: linear-gradient(135deg, #3F2B56 0%, #251736 100%);
     color: #FFFFFF;
@@ -284,6 +295,13 @@ last_modified_date: October 3rd, 2026
   <div class="hero-subtitle">Unlock the power of African languages: Innovate, connect, and build inclusive language technology for tomorrow.</div>
 </div>
 
+<div class="thanks-note" markdown="0">
+  <strong>Thank you for attending AfriLang AI 2026!</strong>
+  The conference took place online on 10 December 2026. Thank you to all speakers, authors, moderators and participants.
+  Accepted papers will be published in the <em>Proceedings of Machine Learning Research (PMLR), Volume 362</em>.
+  See the <a href="{{ '/schedule' | relative_url }}">program</a> and <a href="{{ '/accepted-papers/' | relative_url }}">accepted papers</a>.
+</div>
+
 The field of Natural Language Processing (NLP) has made remarkable strides, yet a significant disparity persists in the resources available for different languages. African languages, in particular, are largely underrepresented in NLP research and development, leading to a critical "low-resource" challenge. This conference aims to address this gap by bringing together NLP researchers, practitioners, and companies from across Africa, with a strong focus on the vibrant East African region. Our goal is to foster collaboration, share cutting-edge research, and showcase practical applications of NLP for African languages, ultimately accelerating the development of robust and inclusive language technologies.
 
 # Call for Submissions
@@ -322,7 +340,7 @@ Submissions must strictly adhere to the **[LaTeX style guide and template](https
 
 ## Format
 
-The conference will take place **fully online** on **December 10th, 2026**. There is no physical venue. To attend, please [register for the conference on Zoom](https://mak-ac-ug.zoom.us/j/81793934882?pwd=IVsoifVHyKm1iZVXUAsjvdrkJvpgzx.1). Once registered, Zoom will email you a personal link to join the meeting on the day.
+The conference took place **fully online** on **December 10th, 2026**.
 
 ## Conference scope and topics
 
