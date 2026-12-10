@@ -78,4 +78,4 @@ Gaëlle Pricile GANGBE (Agence des Systèmes d'Information et du Numérique (ASI
 Idriss Saadallah (Université d'Orléans); Samy Ouzerrout (Université Paul Valéry (Montpellier III))
 
 **#66 – SunflowerASR: Scaling Speech Recognition to 51 African Languages**  
-Tim Wenjie Hu (Stanford University); Evelyn Nafula Ouma (Makerere University); Benjamin Akera (McGill University); John A Quinn (Google)
+Tim Wenjie Hu (Sunbird AI); Evelyn Nafula Ouma (Sunbird AI); Benjamin Akera (Sunbird AI); John A Quinn (Sunbird AI)

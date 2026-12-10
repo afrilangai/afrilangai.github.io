@@ -31,7 +31,7 @@ last_modified_date: December 9, 2026
 | 11:30 – 11:40 | **Paper #53:** How Language Identification Models Handle African Special Characters | Hope Kerubo Ombaba, Lilian Diana Awuor Wanzare, Samuel Omboga Oonge<br>*Maseno University* |
 | 11:40 – 11:50 | **Paper #51:** Synthetic Corpus Generation for Speech-to-Speech translation in Low-resource African Languages | Mercy Melody Chemutai, Ciira wa Maina<br>*Dedan Kimathi University of Technology* |
 | 11:50 – 12:00 | **Paper #56:** Characters, Syllables or Subwords? Tokenising Fongbe for CTC Speech Recognition | Gaëlle Pricile GANGBE, Frejus A. A. Laleye, Imane Adeoti, Izzoudine M. L. Yahaya, Fabroni B. Yoclounon, Jean-Eudes D. Awanvoeke, Kevin Degila, Ferdinand sodokin<br>*Agence des Systèmes d'Information et du Numérique (ASIN); Opscidia; IIDIA* |
-| 12:00 – 12:10 | **Paper #66:** SunflowerASR: Scaling Speech Recognition to 51 African Languages | Tim Wenjie Hu, Evelyn Nafula Ouma, Benjamin Akera, John A Quinn<br>*Stanford University; Makerere University; McGill University; Google* |
+| 12:00 – 12:10 | **Paper #66:** SunflowerASR: Scaling Speech Recognition to 51 African Languages | Tim Wenjie Hu, Evelyn Nafula Ouma, Benjamin Akera, John A Quinn<br>*Sunbird AI* |
 | 12:10 – 12:20 | **Paper #47:** Sunflower at the Edge: Offline Speech Translation for African Languages on Low-Cost Single-Board Computers | Tibabwetiza Joel Muhanguzi, Ernest Tonny Mwebaze, John Quinn<br>*Sunbird AI* |
 | 12:20 – 12:40 | **Session 2 panel: Q&A with presenters** | Questions from the audience to this session's presenters |
 | 12:40 – 13:40 | **Lunch Break** |  |
