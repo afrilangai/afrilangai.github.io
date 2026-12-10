@@ -46,4 +46,4 @@ last_modified_date: December 9, 2026
 | 15:10 – 15:20 | **Paper #39:** Evaluating the Effect of Linguistic Relatedness on Cross-Lingual Transfer in Multilingual ASR for Low-Resource African Languages | Andrei Florian, Cynthia Jayne Amol, Hope Kerubo Ombaba, Xiaoyu Cui, Boniface Mwau, Biatus Maina Kamau, Lilian Diana Awuor Wanzare, Christiane Fellbaum, Happy Buzaaba<br>*Princeton University; Maseno University* |
 | 15:20 – 15:30 | **Paper #38:** What Survives the Message Limit? Preserving Critical Instructions in African-Language SMS | Avinash Goutham Aluguvelly<br>*University of Texas at Austin* |
 | 15:30 – 16:00 | **Session 3 panel: Q&A with presenters** | Questions from the audience to this session's presenters |
-| 16:00 – 16:45 | **Plenary** | African Language Technology in Africa (current status and future outlook) — Moderated by TBC |
+| 16:00 – 16:45 | **Plenary and Closing Remarks** | African Language Technology in Africa (current status and future outlook) — Benjamin Akera and Prof. Engineer Bainomugisha |
