@@ -23,7 +23,7 @@ last_modified_date: December 9, 2026
 | 10:10 – 10:20 | **Paper #60:** Reading Between Scripts: Direct Cross-Script Recognition and Error Analysis of Hausa Ajami Manuscripts | Idriss Saadallah, Samy Ouzerrout<br>*Université d'Orléans; Université Paul Valéry (Montpellier III)* |
 | 10:20 – 10:30 | **Paper #52:** Toward Kikuyu Speech Technology for Healthcare: A Pilot Health Speech Dataset | Njeri Kahoro, Ciira wa Maina, Mary Wambui Kariuki, Braxton Mandara<br>*Dedan Kimathi University of Technology; Centre for Data Science and Artificial Intelligence (DSAIL)* |
 | 10:30 – 10:50 | **Session 1 panel: Q&A with presenters** | Questions from the audience to this session's presenters |
-| **10:50 – 12:40** | **Paper Session 2** | **Moderator: TBC** |
+| **10:50 – 12:40** | **Paper Session 2** | **Moderator: Prof. Engineer Bainomugisha** |
 | 10:50 – 11:00 | **Paper #4:** How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200. | Emmilly Immaculate Namuganga, Mike Mwanje<br>*Carnegie Mellon University Africa; Carnegie Mellon University* |
 | 11:00 – 11:10 | **Paper #11:** Sauti ASR v2: A Code-Switching Recogniser and Benchmark for Swahili–English | Gilbert Korir, Kevin Obote, Moses Njau, Cyprian Kiplangat, Irene Korir, Caroline Heta, Benard Otieno, Alfred Malengo Kondoro<br>*MsingiAI; Kabarak University; Hanyang University* |
 | 11:10 – 11:20 | **Paper #16:** Swahili Text-to-Speech by Full Fine-Tuning of a Monolingual Neural Codec Model: System Description and the Limits of ASR-Based Evaluation | Kevin Obote, GILBERT KORIR, Cyprian Kiplangat, Irene Korir, Caroline Heta, Benard Otieno, Alfred Malengo Kondoro<br>*MsingiAI; Kabarak University; Hanyang University* |
