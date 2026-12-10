@@ -16,7 +16,7 @@ last_modified_date: December 9, 2026
 | 09:05 – 09:15 | **Opening remarks** | Dr. Ernest Mwebaze (Sunbird AI — General Chair) |
 | 09:15 – 09:35 | **Keynote: Frontier AI for African Language Models** | Speaker: Dr. John Quinn (Sunbird AI) |
 | 09:35 – 09:40 | **Keynote Q&A** | Moderated by MC |
-| **09:40 – 10:50** | **Paper Session 1** | **Moderator: Dr. Joyce Nabende** |
+| **09:40 – 10:50** | **Paper Session 1** | **Moderator: Dr. Joyce Nakatumba-Nabende** |
 | 09:40 – 09:50 | **Paper #8:** Beyond Volume: Co-Creation, Representativeness, and Mixed-Method Evaluation for an Under-Resourced Gĩkũyũ Agricultural Corpus | Mark Irura, Markku Tukiainen, Lilian Diana Awuor Wanzare<br>*University of Eastern Finland; Maseno University* |
 | 09:50 – 10:00 | **Paper #29:** Signal in the Noise: A Multi-Task Transformer for Triaging Code-Switched Messages in Kenyan Telecommunications | Christopher Kioko, Kevin Obote, Kennedy Senagi, John Olukuru<br>*Strathmore University* |
 | 10:00 – 10:10 | **Paper #35:** LugaMH: A Luganda Speech Dataset of Simulated Mental Health Conversations | Sulaiman Kagumire, Beijuka Bruno, Marvin Jagen, Denis Musinguzi, Alvin Nahabwe, Amanda Ann Kirabo, Richard kizito, Sylvia Nabukenya, Joyce Nakatumba-Nabende, Andrew Katumba<br>*Makerere University; Makerere University AI Lab* |
